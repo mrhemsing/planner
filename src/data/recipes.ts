@@ -15861,6 +15861,42 @@ const dinnerRecipes: RecipeLibraryEntry[] = [
   },
 ];
 
+dinnerRecipes.push({
+  id: "fish-simmered-in-spicy-garlic-broth",
+  title: "Fish Simmered in Spicy Garlic Broth",
+  category: "Dinner",
+  sourceName: "NYT Cooking - Melissa Clark",
+  sourceUrl: "https://cooking.nytimes.com/recipes/794517736-fish-simmered-in-spicy-garlic-broth?unlocked_article_code=1.QVE.lw3f.qjcKS6rXZ5EB",
+  imageUrl: "https://static01.nyt.com/images/2026/11/12/multimedia/13FD-CLARK-EXCERPTREX1-Fish-in-Spicy-Garlic-Broth-thgb/13FD-CLARK-EXCERPTREX1-Fish-in-Spicy-Garlic-Broth-thgb-videoSixteenByNineJumbo1600.jpg",
+  description: "Fish poached in a tomato and white-wine broth with garlic, chile, warm spices and fresh herbs. Cooking steps summarized from Melissa Clark's NYT Cooking recipe.",
+  favourite: false,
+  tags: ["dinner", "fish", "seafood", "one pot", "weeknight", "garlic", "tomatoes"],
+  plannedDays: [],
+  prepTime: "45 min",
+  serves: 4,
+  ingredients: [
+    { item: "extra-virgin olive oil", amount: "1/3 cup, plus extra to finish", category: "pantry" },
+    { item: "garlic, peeled and smashed", amount: "1 head", category: "produce" },
+    { item: "crushed red pepper (or 1 tablespoon Calabrian chile paste)", amount: "1 teaspoon", category: "pantry" },
+    { item: "cumin or coriander seeds", amount: "1 teaspoon", category: "pantry" },
+    { item: "fine salt", amount: "to taste", category: "pantry" },
+    { item: "cherry tomatoes, halved, or plum tomatoes, diced", amount: "3 cups", category: "produce" },
+    { item: "anchovies, chopped", amount: "2 to 6 fillets (optional)", category: "protein" },
+    { item: "dry white wine", amount: "1/2 cup", category: "pantry" },
+    { item: "thyme", amount: "1 small bunch", category: "produce" },
+    { item: "firm white fish such as cod or halibut, or tuna or swordfish steaks, in 2-inch chunks", amount: "1 1/2 pounds", category: "protein" },
+    { item: "flaky sea salt", amount: "to finish", category: "pantry" },
+    { item: "fresh parsley, mint or basil, chopped", amount: "1/2 cup", category: "produce" },
+    { item: "lemon wedges", amount: "for serving", category: "produce" },
+  ],
+  instructions: [
+    "In a large lidded skillet, warm the oil over medium-low heat. Soften the garlic until golden, about 5 minutes, without burning it. Briefly toast the chile and seeds, then add 1 teaspoon fine salt. Reserve 1 tablespoon of seasoned oil, leaving the garlic in the skillet.",
+    "Over medium-high heat, cook the tomatoes and optional anchovies for 5 to 7 minutes. Add wine and thyme. Bring to a boil, then simmer about 5 minutes, reducing the liquid by a third. Check the seasoning.",
+    "Salt the fish and place it in one layer in the broth. Cover and gently simmer over low heat for 4 to 12 minutes, depending on thickness, until just cooked and opaque.",
+    "Divide the fish, tomatoes and broth among shallow bowls. Finish with the reserved oil, extra olive oil, flaky salt and herbs. Serve with lemon wedges.",
+  ],
+});
+
 const lunchRecipes: RecipeLibraryEntry[] = [
   {
     id: "tomato-and-peach-salad-with-whipped-goat-cheese",

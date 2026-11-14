@@ -1,5 +1,5 @@
 {
-  "count": 436,
+  "count": 437,
   "items": [
     {
       "position": 1,
@@ -3150,6 +3150,14 @@
       "slug": "coconut-beef-curry",
       "recipeId": "coconut-beef-curry",
       "addedAt": "2026-11-02"
+    },
+    {
+      "position": 437,
+      "url": "https://cooking.nytimes.com/recipes/794517736-fish-simmered-in-spicy-garlic-broth",
+      "id": "794517736",
+      "slug": "fish-simmered-in-spicy-garlic-broth",
+      "recipeId": "fish-simmered-in-spicy-garlic-broth",
+      "addedAt": "2026-11-14"
     }
   ]
 }
