@@ -1,5 +1,5 @@
 {
-  "count": 437,
+  "count": 451,
   "items": [
     {
       "position": 1,
@@ -3158,6 +3158,118 @@
       "slug": "fish-simmered-in-spicy-garlic-broth",
       "recipeId": "fish-simmered-in-spicy-garlic-broth",
       "addedAt": "2026-11-14"
+    },
+    {
+      "position": 438,
+      "url": "https://cooking.nytimes.com/recipes/786123687-hot-smoked-salmon-couscous-salad",
+      "id": "786123687",
+      "slug": "hot-smoked-salmon-couscous-salad",
+      "recipeId": "hot-smoked-salmon-couscous-salad",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 439,
+      "url": "https://cooking.nytimes.com/recipes/786138743-chermoula-bean-salad",
+      "id": "786138743",
+      "slug": "chermoula-bean-salad",
+      "recipeId": "chermoula-bean-salad",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 440,
+      "url": "https://cooking.nytimes.com/recipes/786478904-golden-tofu-noodle-bowl",
+      "id": "786478904",
+      "slug": "golden-tofu-noodle-bowl",
+      "recipeId": "golden-tofu-noodle-bowl",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 441,
+      "url": "https://cooking.nytimes.com/recipes/787068090-roasted-salmon-and-broccoli-bowl",
+      "id": "787068090",
+      "slug": "roasted-salmon-and-broccoli-bowl",
+      "recipeId": "roasted-salmon-and-broccoli-bowl",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 442,
+      "url": "https://cooking.nytimes.com/recipes/787762665-shrimp-peperonata",
+      "id": "787762665",
+      "slug": "shrimp-peperonata",
+      "recipeId": "shrimp-peperonata",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 443,
+      "url": "https://cooking.nytimes.com/recipes/790179030-chermoula-roasted-eggplant-and-beans",
+      "id": "790179030",
+      "slug": "chermoula-roasted-eggplant-and-beans",
+      "recipeId": "chermoula-roasted-eggplant-and-beans",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 444,
+      "url": "https://cooking.nytimes.com/recipes/790879740-fish-creole",
+      "id": "790879740",
+      "slug": "fish-creole",
+      "recipeId": "fish-creole",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 445,
+      "url": "https://cooking.nytimes.com/recipes/791401712-farro-stew-chicken-meatballs-peas",
+      "id": "791401712",
+      "slug": "farro-stew-chicken-meatballs-peas",
+      "recipeId": "farro-stew-chicken-meatballs-peas",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 446,
+      "url": "https://cooking.nytimes.com/recipes/792437466-roasted-broccoli-with-beans-and-crispy-bread-crumbs",
+      "id": "792437466",
+      "slug": "roasted-broccoli-with-beans-and-crispy-bread-crumbs",
+      "recipeId": "roasted-broccoli-with-beans-and-crispy-bread-crumbs",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 447,
+      "url": "https://cooking.nytimes.com/recipes/792689349-tofu-with-blistered-green-beans-and-sauce-rof",
+      "id": "792689349",
+      "slug": "tofu-with-blistered-green-beans-and-sauce-rof",
+      "recipeId": "tofu-with-blistered-green-beans-and-sauce-rof",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 448,
+      "url": "https://cooking.nytimes.com/recipes/793031226-nargesi-esfenaj-spinach-and-eggs-with-turmeric",
+      "id": "793031226",
+      "slug": "nargesi-esfenaj-spinach-and-eggs-with-turmeric",
+      "recipeId": "nargesi-esfenaj-spinach-and-eggs-with-turmeric",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 449,
+      "url": "https://cooking.nytimes.com/recipes/794518438-spiced-lentil-stew-with-winter-squash",
+      "id": "794518438",
+      "slug": "spiced-lentil-stew-with-winter-squash",
+      "recipeId": "spiced-lentil-stew-with-winter-squash",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 450,
+      "url": "https://cooking.nytimes.com/recipes/794864348-kale-and-shrimp-salad-with-fish-sauce-dressing",
+      "id": "794864348",
+      "slug": "kale-and-shrimp-salad-with-fish-sauce-dressing",
+      "recipeId": "kale-and-shrimp-salad-with-fish-sauce-dressing",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "position": 451,
+      "url": "https://cooking.nytimes.com/recipes/794860428-shawarma-spiced-turkey-chili",
+      "id": "794860428",
+      "slug": "shawarma-spiced-turkey-chili",
+      "recipeId": "shawarma-spiced-turkey-chili",
+      "addedAt": "2026-11-30"
     }
   ]
 }

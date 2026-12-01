@@ -50,6 +50,1329 @@ const lunchSourceName = "NYT Cooking · Healthy Weekday Lunches";
 
 const dinnerRecipes: RecipeLibraryEntry[] = [
   {
+    "id": "shawarma-spiced-turkey-chili",
+    "title": "Shawarma-Spiced Turkey Chili",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/794860428-shawarma-spiced-turkey-chili",
+    "imageUrl": "https://static01.nyt.com/images/2026/11/20/multimedia/AS-Shawarma-spiced-turkey-chili-zlhq/AS-Shawarma-spiced-turkey-chili-zlhq-videoSixteenByNineJumbo1600.jpg",
+    "description": "Ground turkey and chickpeas simmered with warming shawarma spices, topped with lemon-sumac onions.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "turkey",
+      "chili"
+    ],
+    "plannedDays": [],
+    "prepTime": "30 min",
+    "serves": 3,
+    "ingredients": [
+      {
+        "item": "large red onion, half coarsely chopped, half thinly sliced",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "Juice of ½ lemon (1 ½ tablespoons)",
+        "amount": "",
+        "category": "produce"
+      },
+      {
+        "item": "sumac (optional)",
+        "amount": "1 tablespoon",
+        "category": "pantry"
+      },
+      {
+        "item": "Salt and black pepper",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "extra-virgin olive oil",
+        "amount": "4 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "garlic cloves, coarsely chopped",
+        "amount": "4",
+        "category": "produce"
+      },
+      {
+        "item": "ground cumin",
+        "amount": "1 ½ teaspoons",
+        "category": "pantry"
+      },
+      {
+        "item": "smoked paprika",
+        "amount": "1 ½ teaspoons",
+        "category": "pantry"
+      },
+      {
+        "item": "ground coriander",
+        "amount": "1 teaspoon",
+        "category": "pantry"
+      },
+      {
+        "item": "ground cinnamon or allspice",
+        "amount": "½ teaspoon",
+        "category": "pantry"
+      },
+      {
+        "item": "ground turkey",
+        "amount": "1 pound",
+        "category": "protein"
+      },
+      {
+        "item": "tomato sauce or tomato puree",
+        "amount": "1 (15-ounce) can",
+        "category": "pantry"
+      },
+      {
+        "item": "chickpeas, including their liquid",
+        "amount": "1 (14- to 15-ounce) cans",
+        "category": "pantry"
+      },
+      {
+        "item": "Yogurt, feta, pita chips, mint, cilantro or rice, for serving",
+        "amount": "",
+        "category": "pantry"
+      }
+    ],
+    "instructions": [
+      "In a small bowl, combine the sliced onion, lemon juice, sumac (if using) and a pinch of salt. Toss to combine, then set aside, tossing occasionally.",
+      "In a large Dutch oven or pot, heat 3 tablespoons oil over medium-high. Add the chopped onion and cook until softened and golden, 5 to 7 minutes.",
+      "Add 1 tablespoon oil, the garlic, cumin, paprika, coriander and cinnamon and stir to combine. Add the turkey, season with salt and pepper, and cook, breaking the turkey up into small pieces, until no longer pink, 4 to 6 minutes.",
+      "Add the tomatoes and beans. Scrape up any stuck-on browned bits. Simmer, stirring occasionally, until flavorful and thickened until juicy but not soupy, 5 to 7 minutes. If it gets too thick before the flavors come together, add ½ cup water.",
+      "When the chili is done, use your fingers to hold back the sliced onions while you pour the lemon juice into the pot of chili. Stir to combine, then taste: If the flavors are muted, add salt and pepper. Top the chili with sliced onions and any other garnishes you like."
+    ]
+  },
+  {
+    "id": "kale-and-shrimp-salad-with-fish-sauce-dressing",
+    "title": "Kale and Shrimp Salad With Fish Sauce Dressing",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/794864348-kale-and-shrimp-salad-with-fish-sauce-dressing",
+    "imageUrl": "https://static01.nyt.com/images/2026/11/17/multimedia/SV-Kale-Salad-with-Shrimp-Persimmon-and-Fish-Sauce-Vinaigrette-wltg/SV-Kale-Salad-with-Shrimp-Persimmon-and-Fish-Sauce-Vinaigrette-wltg-videoSixteenByNineJumbo1600.jpg",
+    "description": "Kale, shrimp and persimmon tossed with a lime and fish sauce dressing, mint and cashews.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "shrimp",
+      "salad",
+      "fish"
+    ],
+    "plannedDays": [],
+    "prepTime": "30 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "peeled and deveined jumbo shrimp (21 to 25 count), tails removed",
+        "amount": "¾ pound",
+        "category": "protein"
+      },
+      {
+        "item": "kosher salt (such as Diamond Crystal), plus additional to taste",
+        "amount": "½ teaspoon",
+        "category": "pantry"
+      },
+      {
+        "item": "extra-virgin olive oil, divided, plus additional if needed",
+        "amount": "5 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "fresh lime juice (from about 2 large limes), plus additional to taste",
+        "amount": "¼ cup",
+        "category": "produce"
+      },
+      {
+        "item": "fish sauce (preferably Three Crabs brand), see Tips",
+        "amount": "2 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "sugar",
+        "amount": "4 teaspoons",
+        "category": "pantry"
+      },
+      {
+        "item": "garlic cloves, grated",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "crushed red pepper (to taste)",
+        "amount": "¼ to ½ teaspoon",
+        "category": "pantry"
+      },
+      {
+        "item": "lacinato or curly kale (roughly 2 large bunches), stems removed and leaves sliced",
+        "amount": "1 pound",
+        "category": "produce"
+      },
+      {
+        "item": "medium shallot or ¼ small red onion, sliced thin",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "large ripe but firm Fuyu persimmon, peeled and cut into roughly ¼-inch-thick wedges (about 1 cup), see Tips",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "fresh mint leaves, coarsely chopped",
+        "amount": "½ cup",
+        "category": "produce"
+      },
+      {
+        "item": "lightly salted cashew halves and pieces",
+        "amount": "½ cup",
+        "category": "pantry"
+      }
+    ],
+    "instructions": [
+      "Warm a large skillet over medium-high heat. Season the shrimp on both sides with the salt. Drizzle 2 tablespoons of the olive oil into the hot skillet and swirl to coat. Add the shrimp in a single layer and cook until lightly browned on the first side, about 2 minutes. Turn the shrimp over and cook until opaque and just cooked through, about 1 additional minute. Transfer the shrimp to a large plate and set aside to cool slightly.",
+      "Scrape any olive oil and browned bits left in the skillet into a small liquid measuring cup and stir in the remaining 3 tablespoons of olive oil. Add more olive oil, if needed, to measure ¼ cup total.",
+      "In a large bowl, whisk together the lime juice, fish sauce, sugar, garlic and red pepper until the sugar has dissolved. Gradually whisk in the olive oil mixture to make an emulsified dressing. Pour the dressing back into the liquid measuring cup.",
+      "Add the kale and shallot to the large bowl (no need to clean it out), drizzle with 3 tablespoons of the dressing and use your hands to massage until the kale and shallot start to soften and wilt, about 2 minutes. Set aside.",
+      "Slice each shrimp in half lengthwise then add to the kale along with the persimmon, mint, cashews and the reserved dressing. Toss to combine.",
+      "Taste and season with more salt and lime juice if desired. Divide between 4 large bowls or plates and serve."
+    ]
+  },
+  {
+    "id": "spiced-lentil-stew-with-winter-squash",
+    "title": "Spiced Lentil Stew With Winter Squash",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/794518438-spiced-lentil-stew-with-winter-squash",
+    "imageUrl": "https://static01.nyt.com/images/2026/11/12/multimedia/13FD-CLARK-EXCERPTREX2-Spiced-Lentil-Stew-With-Winter-Squash-1-tpkw/13FD-CLARK-EXCERPTREX2-Spiced-Lentil-Stew-With-Winter-Squash-1-tpkw-videoSixteenByNineJumbo1600.jpg",
+    "description": "A hearty lentil and butternut squash stew with leeks, warm spices and fresh herbs.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "lentil",
+      "stew"
+    ],
+    "plannedDays": [],
+    "prepTime": "90 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "extra-virgin olive oil, plus more for drizzling",
+        "amount": "3 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "small leeks, white and light green parts only, halved lengthwise, cleaned, and thinly sliced (or use an onion or a couple of shallots)",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "tomato paste",
+        "amount": "2 tablespoons",
+        "category": "produce"
+      },
+      {
+        "item": "warm spice blend, such as baharat, curry powder or garam masala",
+        "amount": "2 teaspoons",
+        "category": "pantry"
+      },
+      {
+        "item": "Pinch or two of ground chile powder or crushed red pepper, plus more to taste (optional)",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "brown lentils (see Tips)",
+        "amount": "2 cups",
+        "category": "pantry"
+      },
+      {
+        "item": "butternut squash, peeled, seeded and cut into 1-inch cubes (about 3 cups)",
+        "amount": "1 pound",
+        "category": "produce"
+      },
+      {
+        "item": "fine salt, plus more to taste",
+        "amount": "1½ teaspoons",
+        "category": "pantry"
+      },
+      {
+        "item": "chicken or vegetable broth, homemade or store-bought, plus more as needed",
+        "amount": "8 cups",
+        "category": "pantry"
+      },
+      {
+        "item": "thyme sprigs",
+        "amount": "4",
+        "category": "produce"
+      },
+      {
+        "item": "garlic cloves, finely grated or minced",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "Dash of vinegar (wine, cider, balsamic or sherry) or lemon or lime juice",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "chopped fresh cilantro, dill, parsley or mint for serving",
+        "amount": "½ cup",
+        "category": "produce"
+      }
+    ],
+    "instructions": [
+      "In a large pot, heat the oil over medium-high heat. Add leeks and cook, stirring, until they reach a deep golden color (it’s okay if they get a little dark around the edges), 3 to 6 minutes. Add tomato paste, spice blend and chile powder (if using) and cook, stirring, until the tomato paste is caramelized and the spices are fragrant, 1 to 2 minutes.",
+      "Add lentils, squash and salt; stir until everything is well coated with the spiced leek mixture. Pour in broth and use a wooden spoon to scrape up any browned bits from the bottom of the pot. Tie the thyme with a piece of kitchen twine or bundle it in a piece of cheesecloth and add it to the pot (if you don’t have either of these, just drop in the thyme and scoop out the branches before serving).",
+      "Partially cover pot and bring the liquid to a simmer. Reduce heat to medium-low and continue to simmer, uncovered, until the lentils and squash are tender, 40 minutes to 1 hour. Pour in a little additional broth or water if the pot begins to dry out before the stew is ready.",
+      "Stir in garlic and let the stew simmer a few more minutes to allow the flavors to meld. Add vinegar and taste; add more vinegar, salt or chile until the flavors taste balanced.",
+      "Serve topped with an extra drizzle of oil and plenty of cilantro."
+    ]
+  },
+  {
+    "id": "nargesi-esfenaj-spinach-and-eggs-with-turmeric",
+    "title": "Nargesi Esfenaj (Spinach and Eggs With Turmeric)",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/793031226-nargesi-esfenaj-spinach-and-eggs-with-turmeric",
+    "imageUrl": "https://static01.nyt.com/images/2026/06/19/multimedia/AW-Nargesi-Esfenaj-wqct/AW-Nargesi-Esfenaj-wqct-videoSixteenByNineJumbo1600-v2.jpg",
+    "description": "Turmeric-seasoned spinach and onions with eggs, served with warm flatbread.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "spinach",
+      "eggs"
+    ],
+    "plannedDays": [],
+    "prepTime": "40 min",
+    "serves": 2,
+    "ingredients": [
+      {
+        "item": "small yellow onion, halved and very thinly sliced",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "extra-virgin olive oil, divided",
+        "amount": "5 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "Salt and black pepper",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "garlic cloves, minced",
+        "amount": "4",
+        "category": "produce"
+      },
+      {
+        "item": "ground turmeric",
+        "amount": "1 teaspoon",
+        "category": "pantry"
+      },
+      {
+        "item": "fresh mature spinach (from 1 to 2 bunches), washed, drained and roughly chopped",
+        "amount": "12 ounces",
+        "category": "produce"
+      },
+      {
+        "item": "large eggs",
+        "amount": "4",
+        "category": "protein"
+      },
+      {
+        "item": "Crumbled feta and crushed walnuts (both optional)",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "Warm or toasted flatbread or other bread, for serving",
+        "amount": "",
+        "category": "pantry"
+      }
+    ],
+    "instructions": [
+      "Add the onion and 2 tablespoons olive oil to a large (12-inch) skillet, season with salt, and sauté over medium heat, stirring occasionally, until softened and golden at the edges, about 8 minutes. (If the onions are browning too quickly, reduce the heat to medium-low.)",
+      "Make a well in the center, add another 1 tablespoon oil, add the garlic to the center and let sizzle for 30 seconds, seasoning the oil. Stir into the onion, then cook, stirring frequently, until fragrant, about 2 minutes. Stir in the turmeric and cook, stirring frequently, until bloomed and flavorful, 1 minute. Season to taste with salt, then set aside half of the onions for garnish.",
+      "Add the spinach to the skillet, drizzle with the remaining 2 tablespoons oil, sprinkle generously with salt and sauté until the spinach wilts and darkens, about 4 minutes.",
+      "Make room for the eggs: Create 4 evenly spaced wells in the spinach mixture and add 1 egg to each well. Continue cooking until the eggs are cooked to your desired doneness, about 4 minutes for runny yolks. (You can cover the eggs in the last minute or so to cook evenly.)",
+      "Season the eggs with salt and pepper, dot with remaining onions, plus some feta and walnuts, if you like, and serve with bread."
+    ]
+  },
+  {
+    "id": "tofu-with-blistered-green-beans-and-sauce-rof",
+    "title": "Tofu With Blistered Green Beans and Sauce Rof",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/792689349-tofu-with-blistered-green-beans-and-sauce-rof",
+    "imageUrl": "https://static01.nyt.com/images/2026/10/20/multimedia/20FD-KOMOLAFE-ROFREX2-YK-Tofu-With-Green-Beans-and-Sauce-Rof-hkzt/20FD-KOMOLAFE-ROFREX2-YK-Tofu-With-Green-Beans-and-Sauce-Rof-hkzt-videoSixteenByNineJumbo1600.jpg",
+    "description": "Tofu and blistered green beans with a spicy Senegalese-inspired herb sauce.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "tofu",
+      "beans"
+    ],
+    "plannedDays": [],
+    "prepTime": "45 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "firm or extra-firm tofu, drained",
+        "amount": "1 (14- to 16-ounce) package",
+        "category": "protein"
+      },
+      {
+        "item": "garlic cloves",
+        "amount": "5",
+        "category": "produce"
+      },
+      {
+        "item": "green Scotch bonnet or 6 green bird’s-eye chiles, seeds in or out, depending on heat preference",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "scallions, trimmed and roughly chopped (2 ½ loose cups)",
+        "amount": "1 bunch",
+        "category": "produce"
+      },
+      {
+        "item": "parsley, trimmed and roughly chopped (3 ¼ loose cups)",
+        "amount": "1 bunch",
+        "category": "produce"
+      },
+      {
+        "item": "medium lemons (1 zested and juiced, 1 cut into wedges), divided",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "neutral oil, such as canola or safflower, divided",
+        "amount": "½ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "soy sauce",
+        "amount": "2 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "whole-grain mustard",
+        "amount": "1 tablespoon",
+        "category": "pantry"
+      },
+      {
+        "item": "honey",
+        "amount": "2 teaspoons",
+        "category": "produce"
+      },
+      {
+        "item": "white miso",
+        "amount": "2 teaspoons",
+        "category": "produce"
+      },
+      {
+        "item": "Salt and black pepper",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "fresh green beans, snap peas or snow peas, trimmed and cut in half crosswise (3 ½ cups)",
+        "amount": "12 ounces",
+        "category": "produce"
+      },
+      {
+        "item": "Steamed rice, quinoa or other grain, for serving",
+        "amount": "",
+        "category": "pantry"
+      }
+    ],
+    "instructions": [
+      "Cut tofu into ½-inch-thick slices – you should have 6 to 8 slices – and place on a kitchen towel to dry out as you prepare the rest of the recipe.",
+      "In a food processor, chop garlic and chiles (using about 8 long pulses). Add scallions and parsley, pulsing 8 to 10 more times and scraping down the bowl with a spatula as needed, until mixture resembles confetti, about 3 minutes. Add lemon zest and ¼ cup oil. Combine, using the spatula. You should have about 1 ½ cups. (Alternatively, use a sharp knife to finely chop the ingredients. Transfer mixture to a bowl and stir in the lemon zest and oil.)",
+      "In a large bowl, whisk together soy sauce, mustard, honey, miso and the lemon juice (about 1 tablespoon). Add 3 tablespoons rof to the bowl and season lightly with salt and pepper. Set aside.",
+      "Place a large (10- to 12-inch) stainless steel or cast-iron skillet over medium heat until very hot, 2 to 3 minutes. Add 2 tablespoons oil and place tofu slices flat-side down in a single layer. Season the tofu lightly with salt and pepper. Cook tofu slices without moving until deep golden brown, 10 minutes. Flip, season again with salt and pepper, and cook to brown the other side, 4 to 5 minutes. Immediately transfer tofu to the mustard vinaigrette bowl, making sure the vinaigrette coats the tofu. Cover bowl as you cook the green beans.",
+      "Wipe out skillet and remove from heat. Increase heat to medium-high and return skillet to heat. Add remaining 2 tablespoons oil and the green beans, and season with salt and pepper. Cook, tossing once halfway through cooking, to evenly blister, 8 to 10 minutes. Add 1 cup rof, stir to coat and cook until the rof is warmed and the green beans are just tender, about 2 minutes. (Reserve remaining rof for another use.)",
+      "Divide the tofu slices across four plates, along with any vinaigrette in the bowl. Top with green beans and squeeze a lemon wedge over everything. Serve alongside steamed rice or your favorite cooked grain."
+    ]
+  },
+  {
+    "id": "roasted-broccoli-with-beans-and-crispy-bread-crumbs",
+    "title": "Roasted Broccoli With Beans and Crispy Bread Crumbs",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/792437466-roasted-broccoli-with-beans-and-crispy-bread-crumbs",
+    "imageUrl": "https://static01.nyt.com/images/2026/10/14/multimedia/15FD-APPETITE-BEANSREX-MC-White-Beans-With-Roasted-Broccoli-and-Crispy-Breadcrumbs-tzph/15FD-APPETITE-BEANSREX-MC-White-Beans-With-Roasted-Broccoli-and-Crispy-Breadcrumbs-tzph-videoSixteenByNineJumbo1600.jpg",
+    "description": "Roasted broccoli and beans finished with crisp seasoned bread crumbs.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "broccoli",
+      "beans"
+    ],
+    "plannedDays": [],
+    "prepTime": "35 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "broccoli heads, trimmed and cut lengthwise into big slices",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "plus 3 to 4 tablespoons extra-virgin olive oil, divided",
+        "amount": "½ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "butter, cut into small cubes",
+        "amount": "1 tablespoon",
+        "category": "fridge"
+      },
+      {
+        "item": "fine sea or table salt, plus more as needed",
+        "amount": "1 ½ teaspoons",
+        "category": "pantry"
+      },
+      {
+        "item": "garlic cloves, 1 finely grated, 7 thinly sliced",
+        "amount": "8",
+        "category": "produce"
+      },
+      {
+        "item": "panko bread crumbs",
+        "amount": "⅓ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "coarsely chopped pistachios or other nuts, plus more for serving",
+        "amount": "¼ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "thyme leaves, chopped",
+        "amount": "1 teaspoon",
+        "category": "produce"
+      },
+      {
+        "item": "finely grated lemon zest",
+        "amount": "1 teaspoon",
+        "category": "produce"
+      },
+      {
+        "item": "crushed red pepper flakes, plus more for serving",
+        "amount": "¼ teaspoon",
+        "category": "pantry"
+      },
+      {
+        "item": "white beans, such as cannellini, drained and rinsed",
+        "amount": "2 (15-ounce) cans",
+        "category": "pantry"
+      },
+      {
+        "item": "vegetable broth or water, plus more as needed",
+        "amount": "1 cup",
+        "category": "pantry"
+      },
+      {
+        "item": "chopped fresh soft herbs, such as basil, parsley or cilantro, plus more for garnish",
+        "amount": "½ cup",
+        "category": "produce"
+      },
+      {
+        "item": "Lemon or lime wedges, for serving",
+        "amount": "",
+        "category": "produce"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 450 degrees. Brush broccoli slices with 1 to 2 tablespoons of the olive oil as needed to coat them, and arrange on 1 or 2 sheet pans. Sprinkle lightly with salt and dot with butter.  Roast until well browned one side, 6 to 9 minutes, then flip the pieces and roast until brown on the other, another 6 to 9 minutes (12 to 18 minutes total).",
+      "Meanwhile, in a skillet over medium heat, add 2 tablespoons olive oil, the grated garlic and a pinch of salt. Cook until the garlic is fragrant, 30 seconds to 1 minute. Add the panko and pistachios, and cook, stirring occasionally, until everything is golden and crisp, 2 to 4 minutes. Stir in a pinch of salt, the thyme and lemon zest, then scrape onto a plate to cool. Taste and add more salt if needed.",
+      "Wipe out the skillet with a paper towel, then set it back over medium heat. Add the remaining ½ cup olive oil, red pepper and sliced garlic. Cook, stirring occasionally, until the garlic is pale gold at the edges (don’t let it get dark brown), 2 to 4 minutes.",
+      "Add beans, vegetable broth and 1 teaspoon salt. Bring to a simmer and cook, stirring occasionally, until broth thickens, 8 to 10 minutes. Gently stir in herbs and a squeeze of lemon, then taste and add more salt and lemon juice if needed.",
+      "To serve, top beans with broccoli and crispy crumbs. Garnish with more herbs, chopped nuts and red pepper flakes, if you like."
+    ]
+  },
+  {
+    "id": "farro-stew-chicken-meatballs-peas",
+    "title": "Farro Stew With Chicken Meatballs and Peas",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/791401712-farro-stew-chicken-meatballs-peas",
+    "imageUrl": "https://static01.nyt.com/images/2026/10/07/multimedia/KC-Farro-and-Pea-Stew-with-Chicken-Meatballs-hzkp/KC-Farro-and-Pea-Stew-with-Chicken-Meatballs-hzkp-videoSixteenByNineJumbo1600.jpg",
+    "description": "A one-pot farro stew with chicken meatballs, peas, Parmesan and parsley.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "farro",
+      "stew",
+      "chicken"
+    ],
+    "plannedDays": [],
+    "prepTime": "45 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "extra-virgin olive oil, plus more for serving (optional)",
+        "amount": "2 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "finely chopped carrot (from 1 medium carrot)",
+        "amount": "½ cup",
+        "category": "produce"
+      },
+      {
+        "item": "Salt and black pepper",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "garlic cloves, minced, divided",
+        "amount": "5",
+        "category": "produce"
+      },
+      {
+        "item": "tomato paste",
+        "amount": "2 tablespoons",
+        "category": "produce"
+      },
+      {
+        "item": "farro",
+        "amount": "¾ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "low-sodium chicken broth",
+        "amount": "4 cups",
+        "category": "pantry"
+      },
+      {
+        "item": "large egg",
+        "amount": "1",
+        "category": "protein"
+      },
+      {
+        "item": "plain panko bread crumbs",
+        "amount": "½ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "freshly grated Parmesan, divided, plus more for serving",
+        "amount": "¾ cup",
+        "category": "fridge"
+      },
+      {
+        "item": "chopped parsley, divided",
+        "amount": "¼ cup",
+        "category": "produce"
+      },
+      {
+        "item": "dried oregano",
+        "amount": "1 teaspoon",
+        "category": "produce"
+      },
+      {
+        "item": "red pepper flakes",
+        "amount": "½ teaspoon",
+        "category": "pantry"
+      },
+      {
+        "item": "ground chicken, preferably dark meat",
+        "amount": "1 pound",
+        "category": "protein"
+      },
+      {
+        "item": "frozen peas",
+        "amount": "1 cup",
+        "category": "frozen"
+      }
+    ],
+    "instructions": [
+      "In a large Dutch oven, heat 2 tablespoons oil over medium. Add carrot, season with salt and pepper and cook, stirring occasionally, until softened, 3 minutes. Add about a third of the minced garlic and stir until fragrant, 30 seconds. Add tomato paste and cook, stirring, 1 minute. Add farro and broth, season with salt and pepper and bring to a boil over medium-high heat. Cover, reduce heat to medium-low and simmer for 15 minutes.",
+      "Meanwhile, in a medium bowl, combine egg, panko, ¼ cup of the Parmesan, 2 tablespoons of the parsley, oregano, red pepper flakes and the remaining garlic and mix well. Add chicken, ½ teaspoon salt and ½ teaspoon pepper and mix just until well incorporated. Form into 12 equal meatballs.",
+      "Add meatballs to the pot with the farro mixture (they will not be completely submerged) and bring broth to a simmer over medium-high heat. Cover, reduce heat to medium-low and cook for 5 minutes. Uncover and cook, stirring occasionally, until meatballs are cooked through and farro is tender but toothsome, adding peas halfway through, about 5 minutes longer. Turn off heat and stir in the remaining ½ cup Parmesan and 2 tablespoons parsley.",
+      "Divide stew among bowls. Drizzle with olive oil, if using, and top with more Parmesan and black pepper. Serve warm."
+    ]
+  },
+  {
+    "id": "fish-creole",
+    "title": "Fish Creole",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/790879740-fish-creole",
+    "imageUrl": "https://static01.nyt.com/images/2026/09/25/multimedia/VL-Fish-Creole-flbg/VL-Fish-Creole-flbg-videoSixteenByNineJumbo1600.jpg",
+    "description": "White fish cooked in a Creole-style sauce with peppers, celery, tomatoes and spices.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "fish"
+    ],
+    "plannedDays": [],
+    "prepTime": "30 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "extra-virgin olive oil",
+        "amount": "2 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "cod filets, halibut filets or filets of other thick white fish (about 1 ½ pounds)",
+        "amount": "4 (6-ounce)",
+        "category": "protein"
+      },
+      {
+        "item": "Creole seasoning (homemade or store-bought, such as Tony Cachere’s)",
+        "amount": "1 ½ teaspoons",
+        "category": "produce"
+      },
+      {
+        "item": "Kosher salt and freshly ground black pepper",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "extra-virgin olive oil",
+        "amount": "2 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "medium yellow onion, diced",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "celery ribs, diced",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "green bell pepper, diced",
+        "amount": "1",
+        "category": "pantry"
+      },
+      {
+        "item": "garlic cloves, minced",
+        "amount": "4",
+        "category": "produce"
+      },
+      {
+        "item": "fresh thyme leaves (from about 4 sprigs)",
+        "amount": "1 teaspoon",
+        "category": "produce"
+      },
+      {
+        "item": "Creole seasoning (homemade or store-bought, such as Tony Cachere’s)",
+        "amount": "1 teaspoon",
+        "category": "produce"
+      },
+      {
+        "item": "all-purpose flour",
+        "amount": "1 tablespoon",
+        "category": "produce"
+      },
+      {
+        "item": "dry white wine, optional",
+        "amount": "¼ cup",
+        "category": "produce"
+      },
+      {
+        "item": "diced tomatoes",
+        "amount": "1 (15-ounce) can",
+        "category": "pantry"
+      },
+      {
+        "item": "chicken stock",
+        "amount": "¾ cup",
+        "category": "protein"
+      },
+      {
+        "item": "Worcestershire sauce",
+        "amount": "2 teaspoons",
+        "category": "pantry"
+      },
+      {
+        "item": "Cooked rice, sliced scallions, lemon wedges and hot sauce, for serving",
+        "amount": "",
+        "category": "pantry"
+      }
+    ],
+    "instructions": [
+      "Heat the oven to 400 degrees. Line a baking sheet with parchment paper.",
+      "Place fish filets on the baking sheet. Pat dry and drizzle both sides with olive oil and season evenly with Creole seasoning, ½ teaspoon salt and ½ teaspoon pepper. Bake until the filets are opaque and flake easily with a fork, 11 to 14 minutes.",
+      "While the fish bakes, prepare the tomato sauce. In a large skillet, add the olive oil and heat over medium. Once shimmering-hot, add the onion, celery and bell pepper and cook until softened, about 5 minutes. Add the garlic and cook until fragrant, about 1 minute. Stir in the thyme, Creole seasoning and flour. Deglaze the pan with white wine (or stock or water if not using wine), scraping any browned bits from the bottom of the pan.",
+      "Bring to a simmer and cook until reduced by half, about 1 minute. Stir in the diced tomatoes, chicken stock and Worcestershire. Bring to a hearty simmer and cook until slightly thickened, about 5 minutes. Season with salt and pepper to taste.",
+      "To serve, plate the fish over cooked rice and top generously with tomato sauce. Garnish with scallions, a squeeze of fresh lemon juice and hot sauce."
+    ]
+  },
+  {
+    "id": "chermoula-roasted-eggplant-and-beans",
+    "title": "Chermoula Roasted Eggplant and Beans",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/790179030-chermoula-roasted-eggplant-and-beans",
+    "imageUrl": "https://static01.nyt.com/images/2026/09/22/multimedia/NB-Chermoula-Roasted-Eggplant-and-Beans-mbwz/NB-Chermoula-Roasted-Eggplant-and-Beans-mbwz-videoSixteenByNineJumbo1600.jpg",
+    "description": "Roasted eggplant and beans with a bright, spiced chermoula dressing.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "eggplant",
+      "beans"
+    ],
+    "plannedDays": [],
+    "prepTime": "40 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "medium Italian eggplants or 2 small globe eggplants (about 1½ pounds), trimmed and cut into 1-inch pieces",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "olive oil",
+        "amount": "2 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "cannellini beans, rinsed and drained",
+        "amount": "2 (15-ounce) cans",
+        "category": "pantry"
+      },
+      {
+        "item": "Greek yogurt, for serving (optional)",
+        "amount": "",
+        "category": "fridge"
+      },
+      {
+        "item": "Flatbread, for serving (optional)",
+        "amount": "",
+        "category": "produce"
+      },
+      {
+        "item": "olive oil",
+        "amount": "5 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "garlic cloves, minced or pressed",
+        "amount": "3",
+        "category": "produce"
+      },
+      {
+        "item": "loosely-packed cup fresh cilantro leaves and tender stems, finely chopped",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "loosely-packed cup fresh flat-leaf parsley leaves and tender stems, finely chopped",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "lemon juice (from 1 lemon)",
+        "amount": "2 tablespoons",
+        "category": "produce"
+      },
+      {
+        "item": "tomato paste",
+        "amount": "1 tablespoon",
+        "category": "produce"
+      },
+      {
+        "item": "smoked paprika",
+        "amount": "2 ½ teaspoons",
+        "category": "pantry"
+      },
+      {
+        "item": "ground cumin",
+        "amount": "2 teaspoons",
+        "category": "pantry"
+      },
+      {
+        "item": "fine sea salt, plus more to taste",
+        "amount": "1 teaspoon",
+        "category": "pantry"
+      }
+    ],
+    "instructions": [
+      "Heat the oven to 425 degrees. In a large bowl, toss the eggplant with 2 tablespoons olive oil until evenly coated. Spread on a parchment-lined sheet pan in a single layer and roast for 20 to 25 minutes, turning halfway through, until soft, golden and caramelized around the edges.",
+      "Meanwhile, make the chermoula: In a medium bowl, stir together the olive oil, garlic, cilantro, parsley, lemon juice, tomato paste, paprika, cumin and salt.",
+      "Remove the sheet pan from the oven and carefully slide the parchment paper out from underneath the eggplant, leaving the pieces on the pan. Let cool for about 5 minutes. (The eggplant should still be warm but not piping hot so it can absorb the chermoula without breaking apart when tossed). Add the chermoula directly to the pan and gently toss with the eggplant until evenly coated. Add the cannellini beans and gently toss again until they are coated in the chermoula and roasted eggplant juices. Return the pan to the oven for 5 minutes, until the mixture is warmed through. Taste and season with a pinch of salt if desired.",
+      "Divide among plates or shallow bowls and serve warm, with yogurt spooned over the top, if desired, and flatbread on the side."
+    ]
+  },
+  {
+    "id": "shrimp-peperonata",
+    "title": "Shrimp Peperonata",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/787762665-shrimp-peperonata",
+    "imageUrl": "https://static01.nyt.com/images/2026/08/26/multimedia/SP-Shrimp-With-Caramelized-Peppers-and-Onions-hcgf/SP-Shrimp-With-Caramelized-Peppers-and-Onions-hcgf-videoSixteenByNineJumbo1600.jpg",
+    "description": "Shrimp with sweet peppers, onions, tomato paste and capers, finished with wine vinegar.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "shrimp"
+    ],
+    "plannedDays": [],
+    "prepTime": "40 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "large shrimp, peeled and deveined",
+        "amount": "1 pound",
+        "category": "protein"
+      },
+      {
+        "item": "Salt and black pepper",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "extra-virgin olive oil, divided",
+        "amount": "4 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "medium red, yellow or orange bell peppers, or a combination (about 1 ½ pounds), thinly sliced",
+        "amount": "3",
+        "category": "produce"
+      },
+      {
+        "item": "medium red onion, thinly sliced",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "garlic cloves, thinly sliced",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "tomato paste",
+        "amount": "3 tablespoons",
+        "category": "produce"
+      },
+      {
+        "item": "capers",
+        "amount": "2 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "water",
+        "amount": "1 ½ cups",
+        "category": "produce"
+      },
+      {
+        "item": "red or white wine vinegar",
+        "amount": "1 tablespoon",
+        "category": "pantry"
+      },
+      {
+        "item": "Chopped fresh parsley or basil (optional), to garnish",
+        "amount": "",
+        "category": "produce"
+      },
+      {
+        "item": "Cooked white rice, orzo or polenta, for serving (optional)",
+        "amount": "",
+        "category": "pantry"
+      }
+    ],
+    "instructions": [
+      "Pat the shrimp dry and season with salt and pepper. In a large (12-inch) skillet, heat 1 tablespoon of olive oil over medium-high. Add the shrimp and cook until pink and lightly golden in spots, 1 to 2 minutes per side. Transfer the shrimp to a plate.",
+      "Heat the remaining 3 tablespoons of olive oil in the skillet. Add the peppers, onion and garlic. Season with salt and pepper, and cook, stirring occasionally, until the peppers have softened and the onion is lightly caramelized, 5 to 7 minutes.",
+      "Add the tomato paste and capers and cook, stirring occasionally, until the tomato paste has darkened and starts to caramelize in a few spots and stick to the bottom of the pan, about 2 minutes.",
+      "Stir in 1 ½ cups of water, scraping up any browned bits on the bottom of the pan with a wooden spoon. Bring to a simmer then reduce the heat to medium and continue to simmer, stirring occasionally, until the peppers are very tender and slinky and most but not all of the liquid has evaporated, about 15 minutes.",
+      "Add the shrimp and any juices on the plate and stir gently until warmed through, about 1 minute.",
+      "Remove from heat and stir in the vinegar. Season to taste with salt and pepper. Serve spooned over cooked rice, orzo or polenta and garnish with parsley or basil, if using."
+    ]
+  },
+  {
+    "id": "roasted-salmon-and-broccoli-bowl",
+    "title": "Roasted Salmon and Broccoli Bowl",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/787068090-roasted-salmon-and-broccoli-bowl",
+    "imageUrl": "https://static01.nyt.com/images/2026/08/18/multimedia/AL-Roasted-Broccoli-Red-Onion-and-Rice-Salad-With-Salmon-hfqk/AL-Roasted-Broccoli-Red-Onion-and-Rice-Salad-With-Salmon-hfqk-videoSixteenByNineJumbo1600.jpg",
+    "description": "Roasted salmon and broccoli over rice with a lemon, mustard and anchovy dressing.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "salmon",
+      "broccoli"
+    ],
+    "plannedDays": [],
+    "prepTime": "45 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "salmon fillet, skin on or off",
+        "amount": "1 (1-pound)",
+        "category": "protein"
+      },
+      {
+        "item": "extra-virgin olive oil, divided",
+        "amount": "¼ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "Salt and freshly ground black pepper",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "jasmine rice",
+        "amount": "¾ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "water",
+        "amount": "1 ¼ cups",
+        "category": "produce"
+      },
+      {
+        "item": "broccoli crowns, trimmed, cut into cut into 1- to 1 ½-inch pieces",
+        "amount": "1 ½ pounds",
+        "category": "produce"
+      },
+      {
+        "item": "large red onion, sliced into thick wedges",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "fresh lemon juice, from 1 to 2 lemons",
+        "amount": "4 tablespoons",
+        "category": "produce"
+      },
+      {
+        "item": "Dijon mustard",
+        "amount": "2 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "anchovy fillets, minced",
+        "amount": "6",
+        "category": "protein"
+      },
+      {
+        "item": "large handfuls watercress or baby arugula (about 2 ounces)",
+        "amount": "2",
+        "category": "produce"
+      }
+    ],
+    "instructions": [
+      "Heat oven to 425 degrees. Rub the salmon fillet with 1 tablespoon olive oil and season with salt and pepper on all sides. Set aside.",
+      "Rinse the rice until water runs clear. In a small lidded saucepan, combine the rice, 1 ¼ cups water and 1 tablespoon olive oil. Season the water to taste with salt and bring to a boil over high heat. Cover and reduce to a gentle simmer over medium-low and cook for 12 to 15 minutes, until the rice is plumped. Remove from heat and let rest, covered, for 5 minutes.",
+      "Meanwhile, on a large sheet pan, toss the broccoli, red onion and remaining 2 tablespoons olive oil. Season generously with salt and pepper. Roast in the oven for 15 to 20 minutes, tossing once, until tender-crisp and lightly browned.",
+      "In a large salad bowl, combine the cooked rice, roasted broccoli and onions. To the same sheet pan, add the salmon fillet skin side down (if present) and roast until just cooked through, 10 to 14 minutes.",
+      "While the salmon roasts, add the lemon juice, mustard and anchovies to the bowl with the broccoli mixture and toss. Season with salt and pepper to taste. Flake the salmon (discarding any skin) and add to the bowl. Fold in three-fourths of the watercress. Top with the remaining watercress and serve."
+    ]
+  },
+  {
+    "id": "golden-tofu-noodle-bowl",
+    "title": "Golden Tofu Noodle Bowl",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/786478904-golden-tofu-noodle-bowl",
+    "imageUrl": "https://static01.nyt.com/images/2026/08/11/multimedia/HM-Vietnamese-Rice-Noodle-Bowl-bjzp/HM-Vietnamese-Rice-Noodle-Bowl-bjzp-videoSixteenByNineJumbo1600.jpg",
+    "description": "Golden turmeric tofu over rice noodles with crunchy vegetables, herbs and a lime dressing.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "tofu",
+      "noodle"
+    ],
+    "plannedDays": [],
+    "prepTime": "40 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "Salt and black pepper",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "rice vermicelli noodles",
+        "amount": "8 ounces",
+        "category": "pantry"
+      },
+      {
+        "item": "extra-virgin olive oil, plus more for drizzling",
+        "amount": "2 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "ground turmeric",
+        "amount": "1 teaspoon",
+        "category": "pantry"
+      },
+      {
+        "item": "extra-firm tofu, drained and cut into 1-inch cubes",
+        "amount": "1 (15-ounce) block",
+        "category": "protein"
+      },
+      {
+        "item": "medium carrots (about 5 ounces), coarsely grated",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "Persian cucumbers, cut diagonally into ¼-inch slices",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "(about 6 ounces) romaine lettuce, thinly sliced",
+        "amount": "½ head",
+        "category": "produce"
+      },
+      {
+        "item": "roasted peanuts, roughly chopped",
+        "amount": "⅓ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "fresh basil leaves, for serving",
+        "amount": "1 handful",
+        "category": "produce"
+      },
+      {
+        "item": "fresh cilantro leaves, for serving",
+        "amount": "1 handful",
+        "category": "produce"
+      },
+      {
+        "item": "lime juice (from about 4 limes)",
+        "amount": "½ cup",
+        "category": "produce"
+      },
+      {
+        "item": "maple syrup or brown sugar",
+        "amount": "5 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "soy sauce or tamari",
+        "amount": "2 tablespoons",
+        "category": "pantry"
+      },
+      {
+        "item": "garlic clove, finely grated",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "Thai red chile, finely chopped",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "salt",
+        "amount": "1 teaspoon",
+        "category": "pantry"
+      }
+    ],
+    "instructions": [
+      "Start the salad: Bring a large pot of salted water to the boil. Add the rice noodles and cook according to package instructions until tender, using a wooden chopstick or tongs to gently separate the noodles. Drain, refresh under cold water, and drain again.",
+      "Meanwhile, add the olive oil, turmeric, 1 teaspoon salt and a big pinch of black pepper to a medium bowl and stir to combine. Add the tofu and toss gently to coat.",
+      "Heat a medium skillet on medium high for 1 to 2 minutes. Add the tofu cubes and cook until golden all over, about 2 minutes per side (depending upon the size of your pan, you may need to cook in batches).",
+      "Make the vegan nước chấm: Place the lime juice, maple syrup, soy sauce, garlic, Thai chile and salt into a bowl and whisk to combine.",
+      "Drizzle 1 to 2 tablespoons of olive oil over the noodles, season with a pinch of salt and toss them to loosen them up. Divide the noodles among four wide bowls or rimmed dinner plates. Nestle bundles of the tofu, carrots, cucumbers and lettuce on top, along with small handfuls of peanuts, basil and cilantro. Serve with a bowl of the nước chấm on the side."
+    ]
+  },
+  {
+    "id": "chermoula-bean-salad",
+    "title": "Chermoula Bean Salad",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/786138743-chermoula-bean-salad",
+    "imageUrl": "https://static01.nyt.com/images/2026/08/13/multimedia/AS-Chermoula-Beans-gzbw/AS-Chermoula-Beans-gzbw-videoSixteenByNineJumbo1600.jpg",
+    "description": "Butter beans, carrots and dates tossed with cilantro-parsley chermoula.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "salad"
+    ],
+    "plannedDays": [],
+    "prepTime": "20 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "cilantro leaves and tender stems",
+        "amount": "1 packed cup",
+        "category": "produce"
+      },
+      {
+        "item": "parsley leaves and tender stems",
+        "amount": "1 packed cup",
+        "category": "produce"
+      },
+      {
+        "item": "serrano chile, roughly chopped (seeds removed if desired)",
+        "amount": "1",
+        "category": "produce"
+      },
+      {
+        "item": "garlic cloves",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "sweet paprika",
+        "amount": "1 ½ teaspoons",
+        "category": "pantry"
+      },
+      {
+        "item": "ground cumin",
+        "amount": "1 teaspoon",
+        "category": "pantry"
+      },
+      {
+        "item": "lemon juice (from 2 lemons)",
+        "amount": "⅓ cup",
+        "category": "produce"
+      },
+      {
+        "item": "extra-virgin olive oil",
+        "amount": "⅓ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "Salt",
+        "amount": "",
+        "category": "pantry"
+      },
+      {
+        "item": "butter beans, drained and rinsed",
+        "amount": "2 (15-ounce) cans",
+        "category": "pantry"
+      },
+      {
+        "item": "medium carrots, thinly sliced into bite-size rounds or half-moons",
+        "amount": "2",
+        "category": "produce"
+      },
+      {
+        "item": "Medjool dates, pitted and coarsely chopped",
+        "amount": "3",
+        "category": "pantry"
+      }
+    ],
+    "instructions": [
+      "In a food processor, pulse the cilantro, parsley, serrano and garlic until finely chopped. Add the paprika, cumin, lemon juice, olive oil and a big pinch of salt. Pulse until saucy. (Makes 1 cup.)",
+      "In a large bowl, combine the sauce, beans, carrots and dates. Stir to combine, then taste for salt. Salad will keep in an airtight container for up to 3 days refrigerated."
+    ]
+  },
+  {
+    "id": "hot-smoked-salmon-couscous-salad",
+    "title": "Hot-Smoked Salmon Couscous Salad",
+    "category": "Dinner",
+    "sourceName": "NYT Cooking",
+    "sourceUrl": "https://cooking.nytimes.com/recipes/786123687-hot-smoked-salmon-couscous-salad",
+    "imageUrl": "https://static01.nyt.com/images/2026/08/07/multimedia/SP-Hot-Smoked-Salmon-Couscous-Salad-ljgh/SP-Hot-Smoked-Salmon-Couscous-Salad-ljgh-videoSixteenByNineJumbo1600.jpg",
+    "description": "Hot-smoked salmon and couscous with quick-pickled onions, cucumber and arugula.",
+    "favourite": false,
+    "tags": [
+      "dinner",
+      "nyt",
+      "salmon",
+      "couscous",
+      "salad"
+    ],
+    "plannedDays": [],
+    "prepTime": "35 min",
+    "serves": 4,
+    "ingredients": [
+      {
+        "item": "small red onion, thinly sliced",
+        "amount": "½",
+        "category": "produce"
+      },
+      {
+        "item": "red or white wine vinegar",
+        "amount": "¼ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "uncooked couscous",
+        "amount": "1 cup",
+        "category": "pantry"
+      },
+      {
+        "item": "plus 1 tablespoon extra-virgin olive oil, divided",
+        "amount": "¼ cup",
+        "category": "pantry"
+      },
+      {
+        "item": "kosher salt, plus more for seasoning",
+        "amount": "¼ teaspoon",
+        "category": "pantry"
+      },
+      {
+        "item": "boiling water",
+        "amount": "1 cup",
+        "category": "produce"
+      },
+      {
+        "item": "Dijon mustard",
+        "amount": "1 tablespoon",
+        "category": "pantry"
+      },
+      {
+        "item": "dried oregano",
+        "amount": "2 teaspoons",
+        "category": "produce"
+      },
+      {
+        "item": "hot-smoked salmon fillets",
+        "amount": "2 (5-ounce)",
+        "category": "protein"
+      },
+      {
+        "item": "Persian or mini cucumbers, sliced",
+        "amount": "4",
+        "category": "produce"
+      },
+      {
+        "item": "arugula",
+        "amount": "1 packed cup",
+        "category": "produce"
+      },
+      {
+        "item": "Freshly ground black pepper",
+        "amount": "",
+        "category": "pantry"
+      }
+    ],
+    "instructions": [
+      "Put the red onion slices in a small fine-mesh strainer and rinse under cool water for 10 seconds to soften their bite. Drain well then transfer to a large bowl. Add the vinegar and set aside to quick-pickle as you prepare the couscous.",
+      "Put the couscous in a medium heatproof bowl, add 1 tablespoon of olive oil and ¼ teaspoon of salt, and stir to coat the grains. Pour the boiling water over the couscous, immediately cover the bowl and let stand for 10 minutes. Fluff the couscous with a fork to separate the grains.",
+      "Add the remaining ¼ cup olive oil, the mustard and oregano to the bowl of quick-pickled onion and stir to combine. Add the couscous and toss well. Remove and discard the skin from the salmon. Flake the salmon into large chunks with your hands and add it to the bowl along with the cucumbers and arugula. Toss until well combined. Season with salt and pepper and serve."
+    ]
+  },
+  {
     id: "sheet-pan-feta-with-chickpeas-and-tomatoes",
     title: "Sheet-Pan Feta With Chickpeas and Tomatoes",
     category: "Dinner",
